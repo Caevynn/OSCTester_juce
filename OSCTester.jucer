@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="nBuJlH" name="OSCTester" projectType="guiapp" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="20">
+  <MAINGROUP id="h2tkJf" name="OSCTester">
+    <GROUP id="{57CAB390-BF60-FB7B-4154-CCE336DE3601}" name="Source">
+      <GROUP id="{BCF70615-340C-715D-C4E1-68D5AEF9F221}" name="Components">
+        <FILE id="KnzUZz" name="ConsoleOutput.h" compile="0" resource="0" file="Source/Components/ConsoleOutput.h"/>
+        <FILE id="Jyrf4c" name="GroupWithBorder.h" compile="0" resource="0"
+              file="Source/Components/GroupWithBorder.h"/>
+      </GROUP>
+      <GROUP id="{9CE70E3E-F76B-A6CC-B577-173625088691}" name="OSC">
+        <FILE id="m2K4hF" name="OSCBase.h" compile="0" resource="0" file="Source/OSC/OSCBase.h"/>
+        <FILE id="X6ZLxs" name="OSCImplementation.h" compile="0" resource="0"
+              file="Source/OSC/OSCImplementation.h"/>
+      </GROUP>
+      <FILE id="eLIRGJ" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="fZGmUO" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+      <FILE id="qG7VDl" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+      <FILE id="xFdwTx" name="Receiver.h" compile="0" resource="0" file="Source/Receiver.h"/>
+      <FILE id="DPd4Gg" name="Sender.h" compile="0" resource="0" file="Source/Sender.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_osc" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="OSCTester_debug" useRuntimeLibDLL="0"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="OSCTester" useRuntimeLibDLL="0"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_core" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_osc" path="../../../../../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
